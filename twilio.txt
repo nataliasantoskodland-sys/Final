@@ -1,0 +1,7 @@
+TWILIO_ACCOUNT_SID = 'ACec2ad7d386cf9af7a29220b1af5b6c66'  # Reemplaza con tu SID de cuenta de Twilio
+TWILIO_AUTH_TOKEN = '5dea204c5d03c0d37ee18a3c461a23c3'  # Reemplaza con tu token de autenticación de Twilio
+TWILIO_PHONE_NUMBER = 'whatsapp:+14155238886'  # Reemplaza con tu número de Twilio
+
+app.secret_key = 'tu_clave_secreta'  # Necesaria para usar session y flash
+
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///catalogo.db'

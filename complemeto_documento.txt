@@ -1,0 +1,13 @@
+☁️ Paso 5: El Despliegue en Render (Paso a Paso)
+Una vez que tengas tu código en tu repositorio de GitHub:
+Inicia sesión en Render.com usando tu cuenta de GitHub.
+Haz clic en el botón azul "New +" y selecciona "Web Service".
+Elige tu repositorio de la lista y dale a conectar.
+Llena los campos técnicos de la siguiente forma:
+Name: ecobooking-tu-apellido
+Language: Python
+Branch: main (o la rama que uses)
+Build Command: pip install -r requirements.txt
+Start Command: gunicorn app:app
+Configura tus secretos: Busca la pestaña "Environment", presiona "Add Environment Variable" y copia las variables idénticas a las de tu archivo .env local.
+Haz clic en "Create Web Service". ¡El sistema empezará a compilar y te dará tu dirección pública de internet!

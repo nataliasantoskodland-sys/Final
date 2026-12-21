@@ -1,0 +1,22 @@
+{% extends "base.html" %} {% block content %}
+<div class="max-w-md mx-auto bg-white p-8 rounded shadow-md">
+  <h2 class="text-2xl font-bold text-gray-800 mb-4">Nuestros Servicios</h2>
+  <div class="space-y-4">
+    {% for service in services %}
+    <div class="p-4 border border-gray-300 rounded">
+      <h3 class="text-xl font-semibold text-gray-800 mb-2">
+        {{ service.nombre }}
+      </h3>
+      <p class="text-gray-600 mb-2">Precio: {{ service.precio }}</p>
+      {% if service.disponible %}
+      <p class="text-green-600">Disponible 👌</p>
+      {% else %}
+      <p class="text-red-600">No disponible ⛔</p>
+    </div>
+    {% endif %} 
+  </div>
+</div>
+{% endfor %} 
+  </div>
+</div>
+{% endblock %}
